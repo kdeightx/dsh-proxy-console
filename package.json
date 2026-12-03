@@ -1,6 +1,6 @@
 {
   "name": "dsh-proxy-console",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "侧边栏「代理」入口：自动扫描本机代理并存成可切换的配置列表，每条带连通性小标；固定一个本机 HTTP/HTTPS 正向代理入口，面板里启停、看统计与最近请求。",
   "type": "module",
