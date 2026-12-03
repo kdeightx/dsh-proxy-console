@@ -2,6 +2,10 @@
 
 - 发布 copy 副本/指针至 profile `desktop`
 
+## 0.1.2 — 2026-12-03
+
+- 发布 copy 副本/指针至 profile `desktop`
+
 # CHANGELOG
 
 ## 0.1.0 — 2026-11-24
