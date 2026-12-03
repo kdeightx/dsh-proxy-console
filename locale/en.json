@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Proxy console",
+    "description": "Adds a Proxy entry to the sidebar: scans this machine for proxies, keeps a list of saved ones with per-entry reachability badges (select, rename, re-address, delete), and serves a loopback HTTP/HTTPS forward proxy with live counters and recent requests.",
+    "detail": "docs/DETAIL.md"
+  }
+}

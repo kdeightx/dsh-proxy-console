@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Proxy console">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5C79FF"/>
+      <stop offset="1" stop-color="#3650D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#bg)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 101h92"/>
+    <path d="m140 79 24 22-24 22"/>
+    <path d="M186 155H94"/>
+    <path d="m116 133-24 22 24 22"/>
+  </g>
+</svg>

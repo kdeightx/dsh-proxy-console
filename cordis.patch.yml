@@ -1,0 +1,5 @@
+# dsh-proxy-console: 侧栏「代理」入口（sidebar.panellist）+ 中央主面板（main: proxy）。
+# Host 面注册 /dsh-proxy-console/api 控制接口并托管本地正向代理监听。
+- insert:
+    - id: dsh-proxy-console
+      name: 'dsh-proxy-console'
